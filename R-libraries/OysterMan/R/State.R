@@ -483,7 +483,7 @@ setMethod("YPR_SPR",signature(object="State"),
 			if(is.null(object@annual_cycle)) stop("annual_cycle not defined!")
 			if(F_low < 0)  stop("F_low <=0!")
 			if(F_high > object@F_max)  stop("F_high > object@F_max!")
-			if(F_low > F_high) stop ("F_low < F_high")Abalone 
+			if(F_low > F_high) stop ("F_low < F_high") 
 			
 			pre_object <- object
 			catch <- c()
